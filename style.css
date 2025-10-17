@@ -1,0 +1,32 @@
+body{
+    background-color: black;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+h1{
+    font-size: 15rem;
+    font-family:'Montserrat',sans-serif;
+    color: azure;
+    -webkit-text-stroke: 3px cadetblue;
+    position: relative;
+}
+
+h1::before{
+    content: 'Hassnain';
+    position: absolute;
+    width: 0;
+    height: 100%;
+    overflow: hidden;
+    color: lightseagreen;
+    transition: 1s ease-in-out;
+    border-right: 8px solid cadetblue;
+}
+
+h1:hover::before{
+    width: 100%;
+    filter: drop-shadow(cadetblue);
+
+}
